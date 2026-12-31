@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "bloodmc",
+	"version": "${version}",
+	"name": "Caleb's Arsenal",
+	"description": "Authentic port of all weapons from BLOOD (1997) into Minecraft 26.3, complete with 2D QAV HUD viewmodels, sounds, ammo, and crafting.",
+	"authors": [
+		"Ducksly"
+	],
+	"contact": {
+		"homepage": "https://github.com/DuckslyDucksly/calebs-arsenal",
+		"sources": "https://github.com/DuckslyDucksly/calebs-arsenal",
+		"issues": "https://github.com/DuckslyDucksly/calebs-arsenal/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/bloodmc/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.bloodmc.BloodMC"
+		],
+		"client": [
+			"com.bloodmc.client.BloodMCClient"
+		]
+	},
+	"mixins": [
+		"bloodmc.mixins.json",
+		{
+			"config": "bloodmc.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BIB",
+    "IDI",
+    "  I"
+  ],
+  "key": {
+    "B": "minecraft:blaze_rod",
+    "I": "minecraft:iron_ingot",
+    "D": "minecraft:fire_charge"
+  },
+  "result": {
+    "id": "bloodmc:napalm_launcher",
+    "count": 1
+  }
+}

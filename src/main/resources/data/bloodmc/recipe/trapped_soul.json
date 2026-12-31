@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#minecraft:soul_fire_base_blocks",
+    "minecraft:blaze_powder",
+    "minecraft:glowstone_dust"
+  ],
+  "result": {
+    "id": "bloodmc:trapped_soul",
+    "count": 12
+  }
+}

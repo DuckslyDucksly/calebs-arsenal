@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " S ",
+    "GTG",
+    " P "
+  ],
+  "key": {
+    "S": "minecraft:string",
+    "G": "minecraft:gunpowder",
+    "T": "minecraft:tnt",
+    "P": "minecraft:paper"
+  },
+  "result": {
+    "id": "bloodmc:tnt_bundle",
+    "count": 4
+  }
+}

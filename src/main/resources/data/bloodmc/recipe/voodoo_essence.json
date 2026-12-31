@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:rotten_flesh",
+    "minecraft:redstone",
+    "minecraft:spider_eye"
+  ],
+  "result": {
+    "id": "bloodmc:voodoo_essence",
+    "count": 8
+  }
+}

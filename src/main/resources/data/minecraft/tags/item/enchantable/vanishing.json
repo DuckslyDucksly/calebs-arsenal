@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "bloodmc:pitchfork",
+    "bloodmc:flare_pistol",
+    "bloodmc:sawed_off",
+    "bloodmc:tommy_gun",
+    "bloodmc:napalm_launcher",
+    "bloodmc:aerosol_can",
+    "bloodmc:tesla_cannon",
+    "bloodmc:life_leech",
+    "bloodmc:voodoo_doll",
+    "bloodmc:remote_detonator"
+  ]
+}

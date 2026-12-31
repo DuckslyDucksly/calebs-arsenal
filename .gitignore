@@ -1,0 +1,27 @@
+# Gradle / Build / Runtime
+.gradle/
+build/
+out/
+run/
+logs/
+mods/
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Extracted BLOOD (1997) assets — generated locally via tools/extract_blood_assets.py
+src/main/resources/assets/bloodmc/qav/
+src/main/resources/assets/bloodmc/textures/qav/
+src/main/resources/assets/bloodmc/textures/item/
+src/main/resources/assets/bloodmc/sounds/
+src/main/resources/assets/bloodmc/sounds.json
+src/main/resources/assets/bloodmc/icon.png

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " R ",
+    "ITI",
+    " P "
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "I": "minecraft:iron_ingot",
+    "T": "minecraft:tnt",
+    "P": "#bloodmc:pressure_plates"
+  },
+  "result": {
+    "id": "bloodmc:proximity_detonator",
+    "count": 2
+  }
+}

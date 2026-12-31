@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:tnt",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "bloodmc:remote_tnt",
+    "count": 2
+  }
+}

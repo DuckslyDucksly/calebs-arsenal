@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "com.bloodmc.mixin.client",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AvatarRendererMixin",
+		"EntityRendererMixin",
+		"FirstPersonHandsAndItemsRendererMixin",
+		"HumanoidModelMixin",
+		"LightCoordsUtilMixin",
+		"MinecraftClientMixin",
+		"SoundEngineMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
